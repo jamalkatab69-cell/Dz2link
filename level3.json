@@ -1,0 +1,8 @@
+{ "id": 3, "name": "عين السماء", "goalX": 5600, "lives": 3,
+  "terrain": { "roughness": 1.1, "phase": 2.4 },
+  "props": { "gap": 450, "density": 0.75 },
+  "lights": [
+    { "radius": 135, "sweep": 420, "speed": 0.85, "alertRate": 1.7 },
+    { "radius": 120, "sweep": 320, "speed": 1.1, "alertRate": 1.8 }
+  ],
+  "coins": { "start": 420, "step": 340, "count": 15 } }

@@ -1,0 +1,9 @@
+{ "id": 4, "name": "الهروب الكبير", "goalX": 8000, "lives": 2,
+  "terrain": { "roughness": 1.2, "phase": 3.6 },
+  "props": { "gap": 470, "density": 0.72 },
+  "lights": [
+    { "radius": 130, "sweep": 450, "speed": 0.9, "alertRate": 1.8 },
+    { "radius": 120, "sweep": 350, "speed": 1.15, "alertRate": 1.9 },
+    { "radius": 110, "sweep": 500, "speed": 0.7, "alertRate": 2.0 }
+  ],
+  "coins": { "start": 450, "step": 380, "count": 20 } }
